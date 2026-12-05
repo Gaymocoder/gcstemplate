@@ -1,7 +1,9 @@
 #ifndef __GCST_UTILS_DECLARE_ECAT_H__
 #define __GCST_UTILS_DECLARE_ECAT_H__
 
+#include <string>
 #include <type_traits>
+#include <system_error>
 
 #include "gcst/utils/macro.h"
 
