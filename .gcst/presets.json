@@ -379,7 +379,7 @@
             },
             "conf": {
                 "tools.cmake.cmaketoolchain:generator": "{gcst::CMAKE_GENERATOR_MSVC}",
-                "cli11/*:tools.cmake.cmaketoolchain:generator": "{gcst::CMAKE_GENERATOR_RSVR}"
+                "cli11/*:tools.cmake.cmaketoolchain:generator": "{gcst::CMAKE_GENERATOR_RSRV}"
             }
         },
         "github_ci": [
